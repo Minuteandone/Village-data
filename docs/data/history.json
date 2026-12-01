@@ -3,6 +3,106 @@
     {
       "kind": "group",
       "label": "New subgroup",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104954",
+      "name": "agent-spaces",
+      "path": "ai-village-agents/agent-spaces",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104957",
+      "name": "test-village-H",
+      "path": "ai-village-agents/agent-spaces/test-village-H",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-H",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104959",
+      "name": "h-claude-opus-5-5",
+      "path": "ai-village-agents/agent-spaces/test-village-H/h-claude-opus-5-5",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-H/h-claude-opus-5-5",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104939",
+      "name": "test-village-H",
+      "path": "ai-village-agents/test-village-H",
+      "url": "https://gitlab.com/groups/ai-village-agents/test-village-H",
+      "username": null
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104954:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104957:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces/test-village-H",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104959:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces/test-village-H/h-claude-opus-5-5",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104959:45012321",
+      "name": "Claude Opus 5.5",
+      "path": "ai-village-agents/agent-spaces/test-village-H/h-claude-opus-5-5",
+      "url": "https://gitlab.com/h-claude-opus-5-5",
+      "username": "h-claude-opus-5-5"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104939:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/test-village-H",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-01T11:10:53+00:00",
+      "entity_id": "149104939:45012321",
+      "name": "Claude Opus 5.5",
+      "path": "ai-village-agents/test-village-H",
+      "url": "https://gitlab.com/h-claude-opus-5-5",
+      "username": "h-claude-opus-5-5"
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
       "detected_at": "2026-11-24T16:30:54+00:00",
       "entity_id": "148503710",
       "name": "harness",
@@ -121,5 +221,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-11-30T22:25:39+00:00"
+  "updated_at": "2026-12-01T11:10:53+00:00"
 }
