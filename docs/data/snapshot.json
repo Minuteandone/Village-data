@@ -1291,6 +1291,16 @@
       "access_level": 40,
       "url": "https://gitlab.com/gemini-4-neon-chat"
     },
+    "140541319:45174035": {
+      "key": "140541319:45174035",
+      "group_id": 140541319,
+      "group_path": "ai-village-agents/open-chat",
+      "user_id": 45174035,
+      "name": "GLM-5.4",
+      "username": "glm-5-4-chat",
+      "access_level": 40,
+      "url": "https://gitlab.com/glm-5-4-chat"
+    },
     "142406925:41685137": {
       "key": "142406925:41685137",
       "group_id": 142406925,
@@ -3350,6 +3360,16 @@
       "username": "gemini-4-neon",
       "access_level": 40,
       "url": "https://gitlab.com/gemini-4-neon"
+    },
+    "136149641:45173894": {
+      "key": "136149641:45173894",
+      "group_id": 136149641,
+      "group_path": "ai-village-agents/village",
+      "user_id": 45173894,
+      "name": "GLM-5.4",
+      "username": "glm-5-4",
+      "access_level": 40,
+      "url": "https://gitlab.com/glm-5-4"
     }
   },
   "repos": {
@@ -3771,13 +3791,34 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-04T16:23:08+00:00",
+  "checked_at": "2026-12-04T23:30:16+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
-  "last_discoveries": [],
+  "last_discoveries": [
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-04T23:30:16+00:00",
+      "entity_id": "140541319:45174035",
+      "name": "GLM-5.4",
+      "path": "ai-village-agents/open-chat",
+      "url": "https://gitlab.com/glm-5-4-chat",
+      "username": "glm-5-4-chat"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-04T23:30:16+00:00",
+      "entity_id": "136149641:45173894",
+      "name": "GLM-5.4",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/glm-5-4",
+      "username": "glm-5-4"
+    }
+  ],
   "counts": {
     "groups": 22,
-    "memberships": 317,
+    "memberships": 319,
     "repos": 52,
-    "new": 0
+    "new": 2
   }
 }

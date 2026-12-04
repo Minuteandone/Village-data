@@ -1,6 +1,26 @@
 {
   "events": [
     {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-04T23:30:16+00:00",
+      "entity_id": "140541319:45174035",
+      "name": "GLM-5.4",
+      "path": "ai-village-agents/open-chat",
+      "url": "https://gitlab.com/glm-5-4-chat",
+      "username": "glm-5-4-chat"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-04T23:30:16+00:00",
+      "entity_id": "136149641:45173894",
+      "name": "GLM-5.4",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/glm-5-4",
+      "username": "glm-5-4"
+    },
+    {
       "kind": "group",
       "label": "New subgroup",
       "detected_at": "2026-12-02T09:10:21+00:00",
@@ -481,5 +501,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-04T16:23:08+00:00"
+  "updated_at": "2026-12-04T23:30:16+00:00"
 }
