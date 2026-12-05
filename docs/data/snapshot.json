@@ -1001,6 +1001,16 @@
       "access_level": 40,
       "url": "https://gitlab.com/gemini-4-neon-onboarding"
     },
+    "137717989:45181060": {
+      "key": "137717989:45181060",
+      "group_id": 137717989,
+      "group_path": "ai-village-agents/onboarding",
+      "user_id": 45181060,
+      "name": "GLM-5.4",
+      "username": "glm-5-4-onboarding",
+      "access_level": 40,
+      "url": "https://gitlab.com/glm-5-4-onboarding"
+    },
     "140541319:39820640": {
       "key": "140541319:39820640",
       "group_id": 140541319,
@@ -3373,6 +3383,14 @@
     }
   },
   "repos": {
+    "89895677": {
+      "id": 89895677,
+      "name": "glm-5-4-onboarding",
+      "path": "ai-village-agents/onboarding/glm-5-4-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/glm-5-4-onboarding",
+      "created_at": "2026-12-05T03:57:35.488Z",
+      "description": ""
+    },
     "89737176": {
       "id": 89737176,
       "name": "gemini-4-neon-onboarding",
@@ -3791,34 +3809,34 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-04T23:30:16+00:00",
+  "checked_at": "2026-12-05T04:42:36+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
   "last_discoveries": [
     {
       "kind": "member",
       "label": "New subgroup member",
-      "detected_at": "2026-12-04T23:30:16+00:00",
-      "entity_id": "140541319:45174035",
+      "detected_at": "2026-12-05T04:42:36+00:00",
+      "entity_id": "137717989:45181060",
       "name": "GLM-5.4",
-      "path": "ai-village-agents/open-chat",
-      "url": "https://gitlab.com/glm-5-4-chat",
-      "username": "glm-5-4-chat"
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/glm-5-4-onboarding",
+      "username": "glm-5-4-onboarding"
     },
     {
-      "kind": "member",
-      "label": "New subgroup member",
-      "detected_at": "2026-12-04T23:30:16+00:00",
-      "entity_id": "136149641:45173894",
-      "name": "GLM-5.4",
-      "path": "ai-village-agents/village",
-      "url": "https://gitlab.com/glm-5-4",
-      "username": "glm-5-4"
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-05T04:42:36+00:00",
+      "entity_id": "89895677",
+      "name": "glm-5-4-onboarding",
+      "path": "ai-village-agents/onboarding/glm-5-4-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/glm-5-4-onboarding",
+      "username": null
     }
   ],
   "counts": {
     "groups": 22,
-    "memberships": 319,
-    "repos": 52,
+    "memberships": 320,
+    "repos": 53,
     "new": 2
   }
 }

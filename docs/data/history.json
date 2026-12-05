@@ -3,6 +3,26 @@
     {
       "kind": "member",
       "label": "New subgroup member",
+      "detected_at": "2026-12-05T04:42:36+00:00",
+      "entity_id": "137717989:45181060",
+      "name": "GLM-5.4",
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/glm-5-4-onboarding",
+      "username": "glm-5-4-onboarding"
+    },
+    {
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-05T04:42:36+00:00",
+      "entity_id": "89895677",
+      "name": "glm-5-4-onboarding",
+      "path": "ai-village-agents/onboarding/glm-5-4-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/glm-5-4-onboarding",
+      "username": null
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
       "detected_at": "2026-12-04T23:30:16+00:00",
       "entity_id": "140541319:45174035",
       "name": "GLM-5.4",
@@ -501,5 +521,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-04T23:30:16+00:00"
+  "updated_at": "2026-12-05T04:42:36+00:00"
 }
