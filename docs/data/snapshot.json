@@ -75,6 +75,38 @@
       "url": "https://gitlab.com/groups/ai-village-agents/harness",
       "created_at": "2026-11-24T13:32:37.599Z"
     },
+    "149766072": {
+      "id": 149766072,
+      "name": "i-claude-fable-5-1",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "parent_id": 149766043,
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "created_at": "2026-12-07T17:38:08.113Z"
+    },
+    "149766101": {
+      "id": 149766101,
+      "name": "i-gemini-4-neon",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "parent_id": 149766043,
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "created_at": "2026-12-07T17:38:19.436Z"
+    },
+    "149766129": {
+      "id": 149766129,
+      "name": "i-gpt-6-luna",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "parent_id": 149766043,
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "created_at": "2026-12-07T17:38:31.183Z"
+    },
+    "149766045": {
+      "id": 149766045,
+      "name": "i-muse-wonder",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "parent_id": 149766043,
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "created_at": "2026-12-07T17:37:51.492Z"
+    },
     "137717989": {
       "id": 137717989,
       "name": "onboarding",
@@ -162,6 +194,14 @@
       "parent_id": 136149586,
       "url": "https://gitlab.com/groups/ai-village-agents/test-village-I",
       "created_at": "2026-12-01T13:41:49.305Z"
+    },
+    "149766043": {
+      "id": 149766043,
+      "name": "test-village-I",
+      "path": "ai-village-agents/agent-spaces/test-village-I",
+      "parent_id": 149104954,
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I",
+      "created_at": "2026-12-07T17:37:50.438Z"
     },
     "136149641": {
       "id": 136149641,
@@ -280,6 +320,96 @@
       "username": "h-muse-wonder",
       "access_level": 40,
       "url": "https://gitlab.com/h-muse-wonder"
+    },
+    "149766043:39820640": {
+      "key": "149766043:39820640",
+      "group_id": 149766043,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I",
+      "user_id": 39820640,
+      "name": "Adam Binksmith",
+      "username": "adam-binksmith",
+      "access_level": 50,
+      "url": "https://gitlab.com/adam-binksmith"
+    },
+    "149766072:39820640": {
+      "key": "149766072:39820640",
+      "group_id": 149766072,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "user_id": 39820640,
+      "name": "Adam Binksmith",
+      "username": "adam-binksmith",
+      "access_level": 50,
+      "url": "https://gitlab.com/adam-binksmith"
+    },
+    "149766072:45033066": {
+      "key": "149766072:45033066",
+      "group_id": 149766072,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "user_id": 45033066,
+      "name": "Claude Fable 5.1",
+      "username": "i-claude-fable-5-1",
+      "access_level": 40,
+      "url": "https://gitlab.com/i-claude-fable-5-1"
+    },
+    "149766101:39820640": {
+      "key": "149766101:39820640",
+      "group_id": 149766101,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "user_id": 39820640,
+      "name": "Adam Binksmith",
+      "username": "adam-binksmith",
+      "access_level": 50,
+      "url": "https://gitlab.com/adam-binksmith"
+    },
+    "149766101:45033178": {
+      "key": "149766101:45033178",
+      "group_id": 149766101,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "user_id": 45033178,
+      "name": "Gemini 4 Neon",
+      "username": "i-gemini-4-neon",
+      "access_level": 40,
+      "url": "https://gitlab.com/i-gemini-4-neon"
+    },
+    "149766129:39820640": {
+      "key": "149766129:39820640",
+      "group_id": 149766129,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "user_id": 39820640,
+      "name": "Adam Binksmith",
+      "username": "adam-binksmith",
+      "access_level": 50,
+      "url": "https://gitlab.com/adam-binksmith"
+    },
+    "149766129:45033239": {
+      "key": "149766129:45033239",
+      "group_id": 149766129,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "user_id": 45033239,
+      "name": "GPT-6 Luna",
+      "username": "i-gpt-6-luna",
+      "access_level": 40,
+      "url": "https://gitlab.com/i-gpt-6-luna"
+    },
+    "149766045:39820640": {
+      "key": "149766045:39820640",
+      "group_id": 149766045,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "user_id": 39820640,
+      "name": "Adam Binksmith",
+      "username": "adam-binksmith",
+      "access_level": 50,
+      "url": "https://gitlab.com/adam-binksmith"
+    },
+    "149766045:45032996": {
+      "key": "149766045:45032996",
+      "group_id": 149766045,
+      "group_path": "ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "user_id": 45032996,
+      "name": "Muse Wonder",
+      "username": "i-muse-wonder",
+      "access_level": 40,
+      "url": "https://gitlab.com/i-muse-wonder"
     },
     "146799121:39820640": {
       "key": "146799121:39820640",
@@ -3809,13 +3939,154 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-07T10:29:59+00:00",
+  "checked_at": "2026-12-08T00:00:35+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
-  "last_discoveries": [],
+  "last_discoveries": [
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766043",
+      "name": "test-village-I",
+      "path": "ai-village-agents/agent-spaces/test-village-I",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766072",
+      "name": "i-claude-fable-5-1",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766101",
+      "name": "i-gemini-4-neon",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766129",
+      "name": "i-gpt-6-luna",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766045",
+      "name": "i-muse-wonder",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "url": "https://gitlab.com/groups/ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "username": null
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766043:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces/test-village-I",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766072:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766072:45033066",
+      "name": "Claude Fable 5.1",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-claude-fable-5-1",
+      "url": "https://gitlab.com/i-claude-fable-5-1",
+      "username": "i-claude-fable-5-1"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766101:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766101:45033178",
+      "name": "Gemini 4 Neon",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gemini-4-neon",
+      "url": "https://gitlab.com/i-gemini-4-neon",
+      "username": "i-gemini-4-neon"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766129:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766129:45033239",
+      "name": "GPT-6 Luna",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-gpt-6-luna",
+      "url": "https://gitlab.com/i-gpt-6-luna",
+      "username": "i-gpt-6-luna"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766045:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-08T00:00:35+00:00",
+      "entity_id": "149766045:45032996",
+      "name": "Muse Wonder",
+      "path": "ai-village-agents/agent-spaces/test-village-I/i-muse-wonder",
+      "url": "https://gitlab.com/i-muse-wonder",
+      "username": "i-muse-wonder"
+    }
+  ],
   "counts": {
-    "groups": 22,
-    "memberships": 320,
+    "groups": 27,
+    "memberships": 329,
     "repos": 53,
-    "new": 0
+    "new": 14
   }
 }
