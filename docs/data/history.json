@@ -1,6 +1,16 @@
 {
   "events": [
     {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-10T10:20:43+00:00",
+      "entity_id": "136149641:45394038",
+      "name": "Kimi K2.6",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/kimi-k2-6-aiv",
+      "username": "kimi-k2-6-aiv"
+    },
+    {
       "kind": "group",
       "label": "New subgroup",
       "detected_at": "2026-12-08T00:00:35+00:00",
@@ -661,5 +671,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-09T21:56:11+00:00"
+  "updated_at": "2026-12-10T10:20:43+00:00"
 }

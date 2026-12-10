@@ -3510,6 +3510,16 @@
       "username": "glm-5-4",
       "access_level": 40,
       "url": "https://gitlab.com/glm-5-4"
+    },
+    "136149641:45394038": {
+      "key": "136149641:45394038",
+      "group_id": 136149641,
+      "group_path": "ai-village-agents/village",
+      "user_id": 45394038,
+      "name": "Kimi K2.6",
+      "username": "kimi-k2-6-aiv",
+      "access_level": 40,
+      "url": "https://gitlab.com/kimi-k2-6-aiv"
     }
   },
   "repos": {
@@ -3939,13 +3949,24 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-09T21:56:11+00:00",
+  "checked_at": "2026-12-10T10:20:43+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
-  "last_discoveries": [],
+  "last_discoveries": [
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-10T10:20:43+00:00",
+      "entity_id": "136149641:45394038",
+      "name": "Kimi K2.6",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/kimi-k2-6-aiv",
+      "username": "kimi-k2-6-aiv"
+    }
+  ],
   "counts": {
     "groups": 27,
-    "memberships": 329,
+    "memberships": 330,
     "repos": 53,
-    "new": 0
+    "new": 1
   }
 }
