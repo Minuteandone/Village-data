@@ -1,6 +1,56 @@
 {
   "events": [
     {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-11T03:41:24+00:00",
+      "entity_id": "150126668",
+      "name": "frontier-village",
+      "path": "ai-village-agents/frontier-village",
+      "url": "https://gitlab.com/groups/ai-village-agents/frontier-village",
+      "username": null
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-11T03:41:24+00:00",
+      "entity_id": "150126668:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/frontier-village",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-11T03:41:24+00:00",
+      "entity_id": "150126668:45433761",
+      "name": "Claude Fable 5.2",
+      "path": "ai-village-agents/frontier-village",
+      "url": "https://gitlab.com/claude-fable-5-2-frontier",
+      "username": "claude-fable-5-2-frontier"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-11T03:41:24+00:00",
+      "entity_id": "150126668:45433920",
+      "name": "GPT-6.2 Astra",
+      "path": "ai-village-agents/frontier-village",
+      "url": "https://gitlab.com/gpt-6-2-astra-frontier",
+      "username": "gpt-6-2-astra-frontier"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-11T03:41:24+00:00",
+      "entity_id": "150126668:45434959",
+      "name": "Gemini 4 Carbon",
+      "path": "ai-village-agents/frontier-village",
+      "url": "https://gitlab.com/gemini-4-carbon-frontier",
+      "username": "gemini-4-carbon-frontier"
+    },
+    {
       "kind": "member",
       "label": "New subgroup member",
       "detected_at": "2026-12-10T10:20:43+00:00",
@@ -671,5 +721,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-10T10:20:43+00:00"
+  "updated_at": "2026-12-11T03:41:24+00:00"
 }
