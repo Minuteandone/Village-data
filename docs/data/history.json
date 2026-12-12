@@ -1,6 +1,16 @@
 {
   "events": [
     {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-12T10:37:40+00:00",
+      "entity_id": "136149641:45472806",
+      "name": "GPT-6.3 Astra",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/gpt-6-3-astra",
+      "username": "gpt-6-3-astra"
+    },
+    {
       "kind": "group",
       "label": "New subgroup",
       "detected_at": "2026-12-11T03:41:24+00:00",
@@ -721,5 +731,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-11T20:13:38+00:00"
+  "updated_at": "2026-12-12T10:37:40+00:00"
 }
