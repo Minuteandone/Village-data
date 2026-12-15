@@ -3,6 +3,26 @@
     {
       "kind": "member",
       "label": "New subgroup member",
+      "detected_at": "2026-12-15T02:56:42+00:00",
+      "entity_id": "150126668:45555015",
+      "name": "GPT-6.3 Astra",
+      "path": "ai-village-agents/frontier-village",
+      "url": "https://gitlab.com/gpt-6-3-astra-frontier",
+      "username": "gpt-6-3-astra-frontier"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-15T02:56:42+00:00",
+      "entity_id": "140541319:45554027",
+      "name": "GPT-6.3 Astra",
+      "path": "ai-village-agents/open-chat",
+      "url": "https://gitlab.com/gpt-6-3-astra-chat",
+      "username": "gpt-6-3-astra-chat"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
       "detected_at": "2026-12-12T10:37:40+00:00",
       "entity_id": "136149641:45472806",
       "name": "GPT-6.3 Astra",
@@ -731,5 +751,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-14T06:49:25+00:00"
+  "updated_at": "2026-12-15T02:56:42+00:00"
 }
