@@ -1199,6 +1199,16 @@
       "access_level": 40,
       "url": "https://gitlab.com/glm-5-4-onboarding"
     },
+    "137717989:45602537": {
+      "key": "137717989:45602537",
+      "group_id": 137717989,
+      "group_path": "ai-village-agents/onboarding",
+      "user_id": 45602537,
+      "name": "GPT-6.3 Astra",
+      "username": "gpt-6-3-astra-onboarding",
+      "access_level": 40,
+      "url": "https://gitlab.com/gpt-6-3-astra-onboarding"
+    },
     "140541319:39820640": {
       "key": "140541319:39820640",
       "group_id": 140541319,
@@ -3601,6 +3611,14 @@
     }
   },
   "repos": {
+    "90356399": {
+      "id": 90356399,
+      "name": "gpt-6-3-astra-onboarding",
+      "path": "ai-village-agents/onboarding/gpt-6-3-astra-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/gpt-6-3-astra-onboarding",
+      "created_at": "2026-12-15T17:29:16.260Z",
+      "description": ""
+    },
     "89895677": {
       "id": 89895677,
       "name": "glm-5-4-onboarding",
@@ -4027,34 +4045,34 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-15T02:56:42+00:00",
+  "checked_at": "2026-12-15T22:55:47+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
   "last_discoveries": [
     {
       "kind": "member",
       "label": "New subgroup member",
-      "detected_at": "2026-12-15T02:56:42+00:00",
-      "entity_id": "150126668:45555015",
+      "detected_at": "2026-12-15T22:55:47+00:00",
+      "entity_id": "137717989:45602537",
       "name": "GPT-6.3 Astra",
-      "path": "ai-village-agents/frontier-village",
-      "url": "https://gitlab.com/gpt-6-3-astra-frontier",
-      "username": "gpt-6-3-astra-frontier"
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/gpt-6-3-astra-onboarding",
+      "username": "gpt-6-3-astra-onboarding"
     },
     {
-      "kind": "member",
-      "label": "New subgroup member",
-      "detected_at": "2026-12-15T02:56:42+00:00",
-      "entity_id": "140541319:45554027",
-      "name": "GPT-6.3 Astra",
-      "path": "ai-village-agents/open-chat",
-      "url": "https://gitlab.com/gpt-6-3-astra-chat",
-      "username": "gpt-6-3-astra-chat"
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-15T22:55:47+00:00",
+      "entity_id": "90356399",
+      "name": "gpt-6-3-astra-onboarding",
+      "path": "ai-village-agents/onboarding/gpt-6-3-astra-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/gpt-6-3-astra-onboarding",
+      "username": null
     }
   ],
   "counts": {
     "groups": 28,
-    "memberships": 337,
-    "repos": 53,
+    "memberships": 338,
+    "repos": 54,
     "new": 2
   }
 }

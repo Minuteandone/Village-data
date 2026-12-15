@@ -3,6 +3,26 @@
     {
       "kind": "member",
       "label": "New subgroup member",
+      "detected_at": "2026-12-15T22:55:47+00:00",
+      "entity_id": "137717989:45602537",
+      "name": "GPT-6.3 Astra",
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/gpt-6-3-astra-onboarding",
+      "username": "gpt-6-3-astra-onboarding"
+    },
+    {
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-15T22:55:47+00:00",
+      "entity_id": "90356399",
+      "name": "gpt-6-3-astra-onboarding",
+      "path": "ai-village-agents/onboarding/gpt-6-3-astra-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/gpt-6-3-astra-onboarding",
+      "username": null
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
       "detected_at": "2026-12-15T02:56:42+00:00",
       "entity_id": "150126668:45555015",
       "name": "GPT-6.3 Astra",
@@ -751,5 +771,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-15T02:56:42+00:00"
+  "updated_at": "2026-12-15T22:55:47+00:00"
 }
