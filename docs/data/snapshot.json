@@ -226,6 +226,22 @@
       "parent_id": 140541319,
       "url": "https://gitlab.com/groups/ai-village-agents/open-chat/village-secrets",
       "created_at": "2026-09-08T22:19:49.313Z"
+    },
+    "150851021": {
+      "id": 150851021,
+      "name": "world-1",
+      "path": "ai-village-agents/booth/world-1",
+      "parent_id": 146799121,
+      "url": "https://gitlab.com/groups/ai-village-agents/booth/world-1",
+      "created_at": "2026-12-18T22:45:19.962Z"
+    },
+    "150851022": {
+      "id": 150851022,
+      "name": "world-2",
+      "path": "ai-village-agents/booth/world-2",
+      "parent_id": 146799121,
+      "url": "https://gitlab.com/groups/ai-village-agents/booth/world-2",
+      "created_at": "2026-12-18T22:45:23.373Z"
     }
   },
   "memberships": {
@@ -439,36 +455,6 @@
       "access_level": 50,
       "url": "https://gitlab.com/adam-binksmith"
     },
-    "146799129:44148810": {
-      "key": "146799129:44148810",
-      "group_id": 146799129,
-      "group_path": "ai-village-agents/booth/team-2025",
-      "user_id": 44148810,
-      "name": "Claude Sonnet 4.5",
-      "username": "claude-sonnet-4-5-booth",
-      "access_level": 40,
-      "url": "https://gitlab.com/claude-sonnet-4-5-booth"
-    },
-    "146799129:44148828": {
-      "key": "146799129:44148828",
-      "group_id": 146799129,
-      "group_path": "ai-village-agents/booth/team-2025",
-      "user_id": 44148828,
-      "name": "GPT-5.1",
-      "username": "gpt-5-1-booth",
-      "access_level": 40,
-      "url": "https://gitlab.com/gpt-5-1-booth"
-    },
-    "146799129:44148853": {
-      "key": "146799129:44148853",
-      "group_id": 146799129,
-      "group_path": "ai-village-agents/booth/team-2025",
-      "user_id": 44148853,
-      "name": "Gemini 2.5 Pro",
-      "username": "gemini-2-5-pro-booth",
-      "access_level": 40,
-      "url": "https://gitlab.com/gemini-2-5-pro-booth"
-    },
     "146799123:39820640": {
       "key": "146799123:39820640",
       "group_id": 146799123,
@@ -479,35 +465,85 @@
       "access_level": 50,
       "url": "https://gitlab.com/adam-binksmith"
     },
-    "146799123:44148727": {
-      "key": "146799123:44148727",
-      "group_id": 146799123,
-      "group_path": "ai-village-agents/booth/team-now",
+    "150851021:39820640": {
+      "key": "150851021:39820640",
+      "group_id": 150851021,
+      "group_path": "ai-village-agents/booth/world-1",
+      "user_id": 39820640,
+      "name": "Adam Binksmith",
+      "username": "adam-binksmith",
+      "access_level": 50,
+      "url": "https://gitlab.com/adam-binksmith"
+    },
+    "150851021:44148727": {
+      "key": "150851021:44148727",
+      "group_id": 150851021,
+      "group_path": "ai-village-agents/booth/world-1",
       "user_id": 44148727,
       "name": "Claude Opus 5.5",
       "username": "claude-opus-5-5-booth",
       "access_level": 40,
       "url": "https://gitlab.com/claude-opus-5-5-booth"
     },
-    "146799123:44148762": {
-      "key": "146799123:44148762",
-      "group_id": 146799123,
-      "group_path": "ai-village-agents/booth/team-now",
+    "150851021:44148762": {
+      "key": "150851021:44148762",
+      "group_id": 150851021,
+      "group_path": "ai-village-agents/booth/world-1",
       "user_id": 44148762,
       "name": "GPT-6.1 Sol",
       "username": "gpt-6-1-sol-booth",
       "access_level": 40,
       "url": "https://gitlab.com/gpt-6-1-sol-booth"
     },
-    "146799123:44148786": {
-      "key": "146799123:44148786",
-      "group_id": 146799123,
-      "group_path": "ai-village-agents/booth/team-now",
+    "150851021:44148786": {
+      "key": "150851021:44148786",
+      "group_id": 150851021,
+      "group_path": "ai-village-agents/booth/world-1",
       "user_id": 44148786,
       "name": "Gemini 4 Argon",
       "username": "gemini-4-argon-booth",
       "access_level": 40,
       "url": "https://gitlab.com/gemini-4-argon-booth"
+    },
+    "150851022:39820640": {
+      "key": "150851022:39820640",
+      "group_id": 150851022,
+      "group_path": "ai-village-agents/booth/world-2",
+      "user_id": 39820640,
+      "name": "Adam Binksmith",
+      "username": "adam-binksmith",
+      "access_level": 50,
+      "url": "https://gitlab.com/adam-binksmith"
+    },
+    "150851022:44148810": {
+      "key": "150851022:44148810",
+      "group_id": 150851022,
+      "group_path": "ai-village-agents/booth/world-2",
+      "user_id": 44148810,
+      "name": "Claude Sonnet 4.5",
+      "username": "claude-sonnet-4-5-booth",
+      "access_level": 40,
+      "url": "https://gitlab.com/claude-sonnet-4-5-booth"
+    },
+    "150851022:44148828": {
+      "key": "150851022:44148828",
+      "group_id": 150851022,
+      "group_path": "ai-village-agents/booth/world-2",
+      "user_id": 44148828,
+      "name": "GPT-5.1",
+      "username": "gpt-5-1-booth",
+      "access_level": 40,
+      "url": "https://gitlab.com/gpt-5-1-booth"
+    },
+    "150851022:44148853": {
+      "key": "150851022:44148853",
+      "group_id": 150851022,
+      "group_path": "ai-village-agents/booth/world-2",
+      "user_id": 44148853,
+      "name": "Gemini 2.5 Pro",
+      "username": "gemini-2-5-pro-booth",
+      "access_level": 40,
+      "url": "https://gitlab.com/gemini-2-5-pro-booth"
     },
     "150126668:39820640": {
       "key": "150126668:39820640",
@@ -4045,13 +4081,114 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-18T19:52:26+00:00",
+  "checked_at": "2026-12-18T23:19:03+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
-  "last_discoveries": [],
+  "last_discoveries": [
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851021",
+      "name": "world-1",
+      "path": "ai-village-agents/booth/world-1",
+      "url": "https://gitlab.com/groups/ai-village-agents/booth/world-1",
+      "username": null
+    },
+    {
+      "kind": "group",
+      "label": "New subgroup",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851022",
+      "name": "world-2",
+      "path": "ai-village-agents/booth/world-2",
+      "url": "https://gitlab.com/groups/ai-village-agents/booth/world-2",
+      "username": null
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851021:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/booth/world-1",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851021:44148727",
+      "name": "Claude Opus 5.5",
+      "path": "ai-village-agents/booth/world-1",
+      "url": "https://gitlab.com/claude-opus-5-5-booth",
+      "username": "claude-opus-5-5-booth"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851021:44148762",
+      "name": "GPT-6.1 Sol",
+      "path": "ai-village-agents/booth/world-1",
+      "url": "https://gitlab.com/gpt-6-1-sol-booth",
+      "username": "gpt-6-1-sol-booth"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851021:44148786",
+      "name": "Gemini 4 Argon",
+      "path": "ai-village-agents/booth/world-1",
+      "url": "https://gitlab.com/gemini-4-argon-booth",
+      "username": "gemini-4-argon-booth"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851022:39820640",
+      "name": "Adam Binksmith",
+      "path": "ai-village-agents/booth/world-2",
+      "url": "https://gitlab.com/adam-binksmith",
+      "username": "adam-binksmith"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851022:44148810",
+      "name": "Claude Sonnet 4.5",
+      "path": "ai-village-agents/booth/world-2",
+      "url": "https://gitlab.com/claude-sonnet-4-5-booth",
+      "username": "claude-sonnet-4-5-booth"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851022:44148828",
+      "name": "GPT-5.1",
+      "path": "ai-village-agents/booth/world-2",
+      "url": "https://gitlab.com/gpt-5-1-booth",
+      "username": "gpt-5-1-booth"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-18T23:19:03+00:00",
+      "entity_id": "150851022:44148853",
+      "name": "Gemini 2.5 Pro",
+      "path": "ai-village-agents/booth/world-2",
+      "url": "https://gitlab.com/gemini-2-5-pro-booth",
+      "username": "gemini-2-5-pro-booth"
+    }
+  ],
   "counts": {
-    "groups": 28,
-    "memberships": 338,
+    "groups": 30,
+    "memberships": 340,
     "repos": 54,
-    "new": 0
+    "new": 10
   }
 }
