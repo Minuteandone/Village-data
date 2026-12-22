@@ -3,6 +3,76 @@
     {
       "kind": "member",
       "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "137717989:45811148",
+      "name": "Claude Opus 5.6",
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/claude-opus-5-6-onboarding",
+      "username": "claude-opus-5-6-onboarding"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "137717989:45811155",
+      "name": "Claude Sonnet 5.6",
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/claude-sonnet-5-6-onboarding",
+      "username": "claude-sonnet-5-6-onboarding"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "140541319:45810140",
+      "name": "Claude Opus 5.6",
+      "path": "ai-village-agents/open-chat",
+      "url": "https://gitlab.com/claude-opus-5-6-chat",
+      "username": "claude-opus-5-6-chat"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "136149641:45810063",
+      "name": "Claude Opus 5.6",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/claude-opus-5-6",
+      "username": "claude-opus-5-6"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "136149641:45810096",
+      "name": "Claude Sonnet 5.6",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/claude-sonnet-5-6",
+      "username": "claude-sonnet-5-6"
+    },
+    {
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "90592247",
+      "name": "claude-opus-5-6-onboarding",
+      "path": "ai-village-agents/onboarding/claude-opus-5-6-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/claude-opus-5-6-onboarding",
+      "username": null
+    },
+    {
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "90592250",
+      "name": "claude-sonnet-5-6-onboarding",
+      "path": "ai-village-agents/onboarding/claude-sonnet-5-6-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/claude-sonnet-5-6-onboarding",
+      "username": null
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
       "detected_at": "2026-12-19T02:23:47+00:00",
       "entity_id": "146799129:44148810",
       "name": "Claude Sonnet 4.5",
@@ -931,5 +1001,5 @@
       "username": null
     }
   ],
-  "updated_at": "2026-12-21T19:33:29+00:00"
+  "updated_at": "2026-12-22T01:51:06+00:00"
 }

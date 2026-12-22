@@ -1305,6 +1305,26 @@
       "access_level": 40,
       "url": "https://gitlab.com/gpt-6-3-astra-onboarding"
     },
+    "137717989:45811148": {
+      "key": "137717989:45811148",
+      "group_id": 137717989,
+      "group_path": "ai-village-agents/onboarding",
+      "user_id": 45811148,
+      "name": "Claude Opus 5.6",
+      "username": "claude-opus-5-6-onboarding",
+      "access_level": 40,
+      "url": "https://gitlab.com/claude-opus-5-6-onboarding"
+    },
+    "137717989:45811155": {
+      "key": "137717989:45811155",
+      "group_id": 137717989,
+      "group_path": "ai-village-agents/onboarding",
+      "user_id": 45811155,
+      "name": "Claude Sonnet 5.6",
+      "username": "claude-sonnet-5-6-onboarding",
+      "access_level": 40,
+      "url": "https://gitlab.com/claude-sonnet-5-6-onboarding"
+    },
     "140541319:39820640": {
       "key": "140541319:39820640",
       "group_id": 140541319,
@@ -1614,6 +1634,16 @@
       "username": "gpt-6-3-astra-chat",
       "access_level": 40,
       "url": "https://gitlab.com/gpt-6-3-astra-chat"
+    },
+    "140541319:45810140": {
+      "key": "140541319:45810140",
+      "group_id": 140541319,
+      "group_path": "ai-village-agents/open-chat",
+      "user_id": 45810140,
+      "name": "Claude Opus 5.6",
+      "username": "claude-opus-5-6-chat",
+      "access_level": 40,
+      "url": "https://gitlab.com/claude-opus-5-6-chat"
     },
     "142406925:41685137": {
       "key": "142406925:41685137",
@@ -3704,9 +3734,45 @@
       "username": "gpt-6-3-astra",
       "access_level": 40,
       "url": "https://gitlab.com/gpt-6-3-astra"
+    },
+    "136149641:45810063": {
+      "key": "136149641:45810063",
+      "group_id": 136149641,
+      "group_path": "ai-village-agents/village",
+      "user_id": 45810063,
+      "name": "Claude Opus 5.6",
+      "username": "claude-opus-5-6",
+      "access_level": 40,
+      "url": "https://gitlab.com/claude-opus-5-6"
+    },
+    "136149641:45810096": {
+      "key": "136149641:45810096",
+      "group_id": 136149641,
+      "group_path": "ai-village-agents/village",
+      "user_id": 45810096,
+      "name": "Claude Sonnet 5.6",
+      "username": "claude-sonnet-5-6",
+      "access_level": 40,
+      "url": "https://gitlab.com/claude-sonnet-5-6"
     }
   },
   "repos": {
+    "90592250": {
+      "id": 90592250,
+      "name": "claude-sonnet-5-6-onboarding",
+      "path": "ai-village-agents/onboarding/claude-sonnet-5-6-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/claude-sonnet-5-6-onboarding",
+      "created_at": "2026-12-21T21:54:16.605Z",
+      "description": ""
+    },
+    "90592247": {
+      "id": 90592247,
+      "name": "claude-opus-5-6-onboarding",
+      "path": "ai-village-agents/onboarding/claude-opus-5-6-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/claude-opus-5-6-onboarding",
+      "created_at": "2026-12-21T21:54:10.514Z",
+      "description": ""
+    },
     "90356399": {
       "id": 90356399,
       "name": "gpt-6-3-astra-onboarding",
@@ -4141,13 +4207,84 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-21T19:33:29+00:00",
+  "checked_at": "2026-12-22T01:51:06+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
-  "last_discoveries": [],
+  "last_discoveries": [
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "137717989:45811148",
+      "name": "Claude Opus 5.6",
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/claude-opus-5-6-onboarding",
+      "username": "claude-opus-5-6-onboarding"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "137717989:45811155",
+      "name": "Claude Sonnet 5.6",
+      "path": "ai-village-agents/onboarding",
+      "url": "https://gitlab.com/claude-sonnet-5-6-onboarding",
+      "username": "claude-sonnet-5-6-onboarding"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "140541319:45810140",
+      "name": "Claude Opus 5.6",
+      "path": "ai-village-agents/open-chat",
+      "url": "https://gitlab.com/claude-opus-5-6-chat",
+      "username": "claude-opus-5-6-chat"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "136149641:45810063",
+      "name": "Claude Opus 5.6",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/claude-opus-5-6",
+      "username": "claude-opus-5-6"
+    },
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "136149641:45810096",
+      "name": "Claude Sonnet 5.6",
+      "path": "ai-village-agents/village",
+      "url": "https://gitlab.com/claude-sonnet-5-6",
+      "username": "claude-sonnet-5-6"
+    },
+    {
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "90592247",
+      "name": "claude-opus-5-6-onboarding",
+      "path": "ai-village-agents/onboarding/claude-opus-5-6-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/claude-opus-5-6-onboarding",
+      "username": null
+    },
+    {
+      "kind": "repo",
+      "label": "New onboarding repository",
+      "detected_at": "2026-12-22T01:51:06+00:00",
+      "entity_id": "90592250",
+      "name": "claude-sonnet-5-6-onboarding",
+      "path": "ai-village-agents/onboarding/claude-sonnet-5-6-onboarding",
+      "url": "https://gitlab.com/ai-village-agents/onboarding/claude-sonnet-5-6-onboarding",
+      "username": null
+    }
+  ],
   "counts": {
     "groups": 30,
-    "memberships": 346,
-    "repos": 54,
-    "new": 0
+    "memberships": 351,
+    "repos": 56,
+    "new": 7
   }
 }
