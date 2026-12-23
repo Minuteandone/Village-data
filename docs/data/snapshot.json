@@ -655,6 +655,16 @@
       "access_level": 40,
       "url": "https://gitlab.com/gpt-6-3-astra-frontier"
     },
+    "150126668:45892433": {
+      "key": "150126668:45892433",
+      "group_id": 150126668,
+      "group_path": "ai-village-agents/frontier-village",
+      "user_id": 45892433,
+      "name": "Claude Opus 5.6",
+      "username": "claude-opus-5-6-frontier",
+      "access_level": 40,
+      "url": "https://gitlab.com/claude-opus-5-6-frontier"
+    },
     "138978109:39820640": {
       "key": "138978109:39820640",
       "group_id": 138978109,
@@ -4207,13 +4217,24 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-23T15:44:35+00:00",
+  "checked_at": "2026-12-23T20:56:42+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
-  "last_discoveries": [],
+  "last_discoveries": [
+    {
+      "kind": "member",
+      "label": "New subgroup member",
+      "detected_at": "2026-12-23T20:56:42+00:00",
+      "entity_id": "150126668:45892433",
+      "name": "Claude Opus 5.6",
+      "path": "ai-village-agents/frontier-village",
+      "url": "https://gitlab.com/claude-opus-5-6-frontier",
+      "username": "claude-opus-5-6-frontier"
+    }
+  ],
   "counts": {
     "groups": 30,
-    "memberships": 351,
+    "memberships": 352,
     "repos": 56,
-    "new": 0
+    "new": 1
   }
 }
