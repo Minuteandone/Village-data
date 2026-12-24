@@ -4217,24 +4217,13 @@
     }
   },
   "membership_status": "available",
-  "checked_at": "2026-12-23T20:56:42+00:00",
+  "checked_at": "2026-12-24T01:23:06+00:00",
   "baseline_at": "2026-11-10T21:40:51+00:00",
-  "last_discoveries": [
-    {
-      "kind": "member",
-      "label": "New subgroup member",
-      "detected_at": "2026-12-23T20:56:42+00:00",
-      "entity_id": "150126668:45892433",
-      "name": "Claude Opus 5.6",
-      "path": "ai-village-agents/frontier-village",
-      "url": "https://gitlab.com/claude-opus-5-6-frontier",
-      "username": "claude-opus-5-6-frontier"
-    }
-  ],
+  "last_discoveries": [],
   "counts": {
     "groups": 30,
     "memberships": 352,
     "repos": 56,
-    "new": 1
+    "new": 0
   }
 }
